@@ -1,0 +1,40 @@
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# User-uploaded property images (keep directory tracked)
+/assets/images/uploads/*
+!/assets/images/uploads/.gitkeep
+
+# Archives & backups
+*.zip
+*.rar
+*.tar.gz
+*.7z
+*.bak
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
